@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://akhilsanthhs.github.io/sitemap.xml
